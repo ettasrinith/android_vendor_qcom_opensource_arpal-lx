@@ -1240,4 +1240,12 @@ enum TAGS_DEFINITIONS {
 };
 typedef enum TAGS_DEFINITIONS TAGS_DEFINITIONS;
 
+/* Tags missing from the public kvh2xml.h; 0 matches no module so these features stay off. */
+#ifndef TAG_NS_LEVEL_CONTROL
+#define TAG_NS_LEVEL_CONTROL 0
+#endif
+#ifndef TAG_MODULE_MIC_OCCLUSION_DET
+#define TAG_MODULE_MIC_OCCLUSION_DET 0
+#endif
+
 #endif
