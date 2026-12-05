@@ -1240,12 +1240,20 @@ enum TAGS_DEFINITIONS {
 };
 typedef enum TAGS_DEFINITIONS TAGS_DEFINITIONS;
 
-/* Tags missing from the public kvh2xml.h; 0 matches no module so these features stay off. */
+/* IDs missing from the public headers; 0 matches no module or event so these features stay off. */
+#include <stdint.h>
 #ifndef TAG_NS_LEVEL_CONTROL
 #define TAG_NS_LEVEL_CONTROL 0
 #endif
 #ifndef TAG_MODULE_MIC_OCCLUSION_DET
 #define TAG_MODULE_MIC_OCCLUSION_DET 0
+#endif
+#ifndef EVENT_ID_MIC_OCCLUSION_STATUS_INFO
+#define EVENT_ID_MIC_OCCLUSION_STATUS_INFO 0
+struct event_id_mic_occlusion_status_info_t {
+    uint16_t occlusion_state;
+};
+typedef struct event_id_mic_occlusion_status_info_t event_id_mic_occlusion_status_info_t;
 #endif
 
 #endif
